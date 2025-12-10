@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Resume</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7e9f5;
+            margin: 0;
+            padding: 0;
+        }
+
+        .resume-container {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 18px rgba(147, 87, 141, 0.4);
+            border-right: 6px solid #93578d;
+            width: 70%;
+            margin: 50px auto;
+            text-align: center;
+        }
+
+     .resume-pic {
+    max-width: 100%;
+    border-radius: 12px;
+    border: 3px solid #db73ea;
+    box-shadow: 0 0 7px rgba(97,64,81,0.5);
+    margin: 0 auto 20px auto; /* center */
+    display: block; /* penting untuk center */
+}
+
+
+
+        .pdf-button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 20px;
+            background-color: #93578d;
+            color: #fff;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .pdf-button:hover {
+            background-color: #db73ea;
+            transform: translateY(-2px);
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+        }
+        
+        .button-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="resume-container">
+        <h1>My Resume</h1>
+
+      
+        <img src="res.png" alt="My Resume Image" class="resume-pic">
+
+      
+        <a href="resume.pdf" target="_blank" class="pdf-button">View Resume PDF</a>
+
+     
+        <a href="resume.pdf" download class="pdf-button">Download Resume</a>
+    </div>
+
+</body>
+</html>
